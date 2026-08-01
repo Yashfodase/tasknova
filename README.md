@@ -1,73 +1,53 @@
 # 🚀 TaskNova
 
-A modern and responsive Task Management Web Application built with React, TypeScript and Vite.
-
-## ✨ Features
-
-- ✅ User Authentication
-- ✅ Task Management
-- ✅ Drag & Drop Tasks
-- ✅ Pomodoro Focus Timer
-- ✅ Calendar View
-- ✅ Analytics Dashboard
-- ✅ Search & Filter
-- ✅ Task Categories
-- ✅ Priority Levels
-- ✅ Due Dates
-- ✅ Dark / Light Theme
-- ✅ Responsive Design
-- ✅ Smooth Animations
-- ✅ Firebase Integration
-
----
-
-## 🛠️ Tech Stack
-
-- React
-- TypeScript
-- Vite
-- Firebase
-- Framer Motion
-- Tailwind CSS
-- Lucide React
-
----
-
-## 📦 Installation
-
-```bash
-git clone https://github.com/YOUR_USERNAME/tasknova.git
-cd tasknova
-npm install
-npm run dev
-```
-
----
-
-## 📸 Screenshots
-
-_Add your project screenshots here._
+A modern productivity workspace built using React, TypeScript, Tailwind CSS, Firebase and Vite.
 
 ---
 
 ## 🌐 Live Demo
 
-Coming Soon
+https://tasknova-dusky.vercel.app/
+
+---
+
+## 💻 GitHub Repository
+
+https://github.com/Yashfodase/tasknova
+
+---
+
+## ✨ Features
+
+- 📋 Task Management
+- 📅 Calendar
+- ⏳ Pomodoro Timer
+- 📊 Analytics Dashboard
+- 🔐 Firebase Authentication
+- 🌙 Dark / Light Theme
+- 📱 Fully Responsive UI
+- ⚡ Fast Performance
+
+---
+
+## 🛠 Tech Stack
+
+- React
+- TypeScript
+- Tailwind CSS
+- Firebase
+- Vite
+
+---
+
+## 📷 Preview
+
+![alt text](image.png)
 
 ---
 
 ## 👨‍💻 Developer
 
-Developed by **Yash Fodse**
+Yash Fodase
 
 LinkedIn:
-(Add your LinkedIn profile link)
-
-GitHub:
-(Add your GitHub profile link)
-
----
-
-## 📄 License
-
-MIT License
+https://www.linkedin.com/in/yash-fodase-ba0788383/?skipRedirect=true
