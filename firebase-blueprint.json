@@ -1,0 +1,26 @@
+{
+  "entities": {
+    "Task": {
+      "title": "Task",
+      "description": "User tasks stored in Firestore",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "priority": { "type": "string", "enum": ["low", "medium", "high"] },
+        "category": { "type": "string", "enum": ["personal", "work", "study"] },
+        "completed": { "type": "boolean" },
+        "createdAt": { "type": "string" },
+        "dueDate": { "type": "string" },
+        "reminder": { "type": "string" },
+        "notes": { "type": "string" },
+        "attachments": { "type": "array", "items": { "type": "string" } },
+        "estimatedTime": { "type": "string" },
+        "order": { "type": "number" }
+      },
+      "required": ["id", "userId", "title", "priority", "category", "completed", "createdAt"]
+    }
+  }
+}
