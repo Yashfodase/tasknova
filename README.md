@@ -6,7 +6,7 @@ A modern productivity workspace built using React, TypeScript, Tailwind CSS, Fir
 
 ## 🌐 Live Demo
 
-https://tasknova-dusky.vercel.app/
+https://tasknova-yash-fodase.vercel.app/
 
 ---
 
