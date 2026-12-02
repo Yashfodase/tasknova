@@ -32,6 +32,7 @@ import { Sparkles, Trash2, Download } from 'lucide-react';
 import { auth, db } from './firebase';
 import { onAuthStateChanged, signOut } from 'firebase/auth';
 import { collection, onSnapshot, doc, setDoc, deleteDoc } from 'firebase/firestore';
+import { Analytics } from '@vercel/analytics/react';
 
 const ONBOARDING_TASKS: Task[] = [
   {
@@ -675,6 +676,7 @@ export default function App() {
       </AnimatePresence>
 
       <Footer isDark={isDark} currentThemeId={themeAccent} />
+      <Analytics />
     </div>
   );
 }
